@@ -121,11 +121,12 @@ strong { font-weight: 600; }
 
 /* ---------- SKILLS ---------- */
 .skills-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; }
-.skill-col { padding: 0 22px; border-left: 1px solid var(--line); }
+.skill-col { padding: 0 28px; border-left: 1px solid var(--line); }
 .skill-col:first-child { border-left: 0; padding-left: 0; }
-.skill-col h3 { font-size: 18px; font-weight: 600; color: var(--accent); margin-bottom: 18px; }
-.tool-list { list-style: none; display: grid; gap: 14px; }
-.tool-list li { display: flex; align-items: center; gap: 14px; font-size: 18px; }
+.skill-col h3 { font-size: 22px; font-weight: 600; color: var(--accent); margin-bottom: 24px; }
+.tool-list { list-style: none; display: grid; gap: 20px; }
+.tool-list li { display: flex; align-items: center; gap: 18px; font-size: 22px; font-weight: 400; }
+.tool-list .ico { flex: 0 0 72px; height: 72px; }
 .ico {
   flex: 0 0 52px; height: 52px; border-radius: 50%;
   display: grid; place-items: center;
@@ -133,12 +134,12 @@ strong { font-weight: 600; }
   font-weight: 800; font-size: 14px; letter-spacing: -.3px;
 }
 .ico.logo { background: #fff; box-shadow: 0 0 0 3px rgba(255, 194, 26, .35); }
-.ico.logo img { width: 58%; height: 58%; object-fit: contain; }
+.ico.logo img { width: 60%; height: 60%; object-fit: contain; }
 .tool-list li:hover .ico.logo { box-shadow: 0 0 0 3px var(--accent); }
-.methods-title { margin: 60px 0 20px; font-size: 18px; font-weight: 600; color: var(--accent); }
+.methods-title { margin: 64px 0 22px; font-size: 22px; font-weight: 600; color: var(--accent); }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; }
 .chips span {
-  border: 1px solid var(--line); background: var(--bg-2); border-radius: 999px; padding: 9px 18px; font-size: 16px;
+  border: 1px solid var(--line); background: var(--bg-2); border-radius: 999px; padding: 10px 20px; font-size: 18px;
   transition: border-color .2s, color .2s;
 }
 .chips span:hover { border-color: var(--accent); color: var(--accent); }
@@ -202,6 +203,10 @@ strong { font-weight: 600; }
 .reveal.visible { opacity: 1; transform: none; }
 
 /* ---------- RESPONSIVE ---------- */
+@media (max-width: 1200px) {
+  .skills-grid { grid-template-columns: 1fr 1fr; row-gap: 40px; }
+  .skill-col:nth-child(3) { border-left: 0; padding-left: 0; }
+}
 @media (max-width: 960px) {
   .hero, .about-grid, .project, .bg-grid { grid-template-columns: 1fr; }
   .project:nth-child(even) .project-visual { order: 0; }
