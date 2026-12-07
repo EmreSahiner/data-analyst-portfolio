@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ad Soyad · Data Analyst Portfolio</title>
+  <meta name="description" content="Junior Data Analyst portfolyosu: SQL, BigQuery, dbt, Power BI, Python ve makine öğrenmesi projeleri." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;600;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%2307072b'/><rect x='7' y='17' width='4' height='8' fill='%23ffc21a'/><rect x='14' y='11' width='4' height='14' fill='%23ffc21a'/><rect x='21' y='6' width='4' height='19' fill='%23ffc21a'/></svg>" />
+</head>
+<body>
+  <!-- ============ NAV ============ -->
+  <header class="nav">
+    <a href="#home" class="logo"><span class="logo-mark">▮▮▮</span> AS</a>
+    <button class="menu-btn" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#home">Ana Sayfa</a>
+      <a href="#about">Hakkımda</a>
+      <a href="#skills">Yetenekler</a>
+      <a href="#background">Eğitim</a>
+      <a href="#projects">Projeler</a>
+      <a href="#contact">İletişim</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <span class="pill">Data Analyst Portfolio</span>
+        <h1 class="hero-name">AD<br /><span class="accent">SOYAD</span></h1>
+        <p class="hero-tagline">Verideki hikâyeyi bulur, iş kararlarına dönüştürürüm.</p>
+        <div class="hero-cta">
+          <a href="#projects" class="btn btn-primary">Projelerimi Gör</a>
+          <a href="cv.pdf" class="btn btn-ghost" download>CV İndir</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="kpi-card">
+          <div class="kpi-head"><span>dashboard.sql</span><span class="dot-row"><i></i><i></i><i></i></span></div>
+          <pre class="code"><span class="kw">SELECT</span> stage,
+       <span class="fn">COUNT</span>(user_id) <span class="kw">AS</span> users
+<span class="kw">FROM</span> sales_funnel
+<span class="kw">GROUP BY</span> stage;</pre>
+          <div class="bars">
+            <div style="--h:100%"><span>Ziyaret</span></div>
+            <div style="--h:68%"><span>Lead</span></div>
+            <div style="--h:41%"><span>Demo</span></div>
+            <div style="--h:22%"><span>Satış</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section id="about" class="section">
+      <span class="pill">Hakkımda</span>
+      <div class="about-grid">
+        <h2 class="big-hello">Merhaba,<br /><span class="accent">ben Ad!</span></h2>
+        <div>
+          <p>
+            Workintech <strong>Data Analyst</strong> programından yeni mezun olmuş, junior seviyede bir veri analistiyim.
+            12 hafta boyunca gerçek iş senaryolarına dayanan <strong>32 proje</strong> geliştirdim: satış hunisi,
+            pazarlama kampanyası, müşteri tutumu, A/B testi, churn tahmini ve gelir tahmini analizleri.
+          </p>
+          <p>
+            SQL ile veriyi sorgulamak, dbt ile dönüştürmek, Power BI ve Looker Studio ile görselleştirmek, Python ile
+            tahmin modelleri kurmak benim günlük araç kutum. En çok önem verdiğim şey: analizi
+            <span class="accent">aksiyona dönüştürülebilir içgörülere</span> çevirmek.
+          </p>
+          <div class="stats">
+            <div><strong>12</strong><span>hafta yoğun eğitim</span></div>
+            <div><strong>32</strong><span>uygulamalı proje</span></div>
+            <div><strong>15+</strong><span>araç &amp; teknoloji</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section id="skills" class="section">
+      <span class="pill">Teknik Yetenekler</span>
+      <div class="skills-grid">
+        <div class="skill-col">
+          <h3>Veri &amp; Sorgulama</h3>
+          <ul class="tool-list">
+            <li><span class="ico">SQL</span>SQL</li>
+            <li><span class="ico">BQ</span>Google BigQuery</li>
+            <li><span class="ico">dbt</span>dbt</li>
+            <li><span class="ico">GS</span>Google Sheets</li>
+          </ul>
+        </div>
+        <div class="skill-col">
+          <h3>Görselleştirme &amp; BI</h3>
+          <ul class="tool-list">
+            <li><span class="ico">PBI</span>Power BI</li>
+            <li><span class="ico">LS</span>Looker Studio</li>
+            <li><span class="ico">PL</span>Plotly</li>
+          </ul>
+        </div>
+        <div class="skill-col">
+          <h3>Python &amp; ML</h3>
+          <ul class="tool-list">
+            <li><span class="ico">Py</span>Python</li>
+            <li><span class="ico">pd</span>Pandas</li>
+            <li><span class="ico">SK</span>Scikit-learn</li>
+            <li><span class="ico">JN</span>Jupyter / Colab</li>
+          </ul>
+        </div>
+        <div class="skill-col">
+          <h3>Entegrasyon &amp; İş Birliği</h3>
+          <ul class="tool-list">
+            <li><span class="ico">Zp</span>Zapier</li>
+            <li><span class="ico">API</span>API &amp; Webhook</li>
+            <li><span class="ico">Git</span>Git &amp; GitHub</li>
+          </ul>
+        </div>
+      </div>
+
+      <h3 class="methods-title">Analiz Yöntemleri</h3>
+      <div class="chips">
+        <span>KPI Belirleme</span><span>Satış Hunisi Analizi</span><span>Kampanya Performansı</span>
+        <span>Müşteri Tutumu Analizi</span><span>Veri Temizleme</span><span>Deduplication</span>
+        <span>Etiketleme Planı / Event Tracking</span><span>Dashboard Tasarımı</span><span>A/B Testi</span>
+        <span>Müşteri Segmentasyonu</span><span>Churn Tahmini</span><span>Gelir Tahmini</span>
+        <span>Değişken Önemi (Feature Importance)</span><span>Veri Ambarı</span>
+      </div>
+    </section>
+
+    <!-- ============ BACKGROUND ============ -->
+    <section id="background" class="section">
+      <span class="pill">Eğitim &amp; Deneyim</span>
+      <div class="bg-grid">
+        <div>
+          <h2 class="col-title">EĞİTİM</h2>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-badge">W</div>
+              <div>
+                <h4>Workintech</h4>
+                <p class="tl-role"><span class="accent">Data Analyst – DATA Pro Programı</span> (2026)</p>
+                <p>12 haftalık, 32 projeli uygulamalı program. Takım halinde haftalık sprintlerle yürütülen gerçek veriyle bitirme projesi.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-badge">Ü</div>
+              <div>
+                <h4>Üniversite Adı</h4>
+                <p class="tl-role"><span class="accent">Bölüm Adı</span> (Mezuniyet Yılı)</p>
+                <p>Lisans derecesi. Buraya kısa bir açıklama ekleyebilirsin.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h2 class="col-title">PROGRAM YOLCULUĞU</h2>
+          <div class="timeline">
+            <div class="tl-item">
+              <div class="tl-badge">01</div>
+              <div>
+                <h4>Data &amp; Temeller</h4>
+                <p class="tl-role"><span class="accent">Sprint 01–04</span> · 10 proje</p>
+                <p>SQL, BigQuery ve Google Sheets ile KPI belirleme, veri temizleme, satış hunisi ve kampanya analizleri.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-badge">02</div>
+              <div>
+                <h4>Veri Çekme, Temizleme &amp; Görselleştirme</h4>
+                <p class="tl-role"><span class="accent">Sprint 05–08</span> · 11 proje</p>
+                <p>Zapier, API ve webhook ile veri toplama; dbt ile dönüşüm; Power BI ve Looker Studio ile dashboard; A/B testleri.</p>
+              </div>
+            </div>
+            <div class="tl-item">
+              <div class="tl-badge">03</div>
+              <div>
+                <h4>Sonuç Analizi, Tahmin Modelleri &amp; Python</h4>
+                <p class="tl-role"><span class="accent">Sprint 09–12</span> · 11 proje</p>
+                <p>Pandas, Scikit-learn ve Plotly ile segmentasyon, churn ve gelir tahmini; Git ile takım halinde bitirme projesi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section id="projects" class="section">
+      <span class="pill">Öne Çıkan Projeler</span>
+      <div id="project-list" class="project-list"></div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section id="contact" class="section contact">
+      <span class="pill">İletişim</span>
+      <h2 class="contact-title">Birlikte <span class="accent">çalışalım!</span></h2>
+      <p class="muted">Junior Data Analyst pozisyonları ve staj fırsatları için bana ulaşabilirsin.</p>
+      <div class="contact-cards">
+        <a class="contact-card" href="https://www.linkedin.com/in/kullanici-adi" target="_blank" rel="noopener">
+          <span class="ico">in</span><div><small>LinkedIn</small><strong>linkedin.com/in/kullanici-adi</strong></div>
+        </a>
+        <a class="contact-card" href="https://github.com/kullanici-adi" target="_blank" rel="noopener">
+          <span class="ico">GH</span><div><small>GitHub</small><strong>github.com/kullanici-adi</strong></div>
+        </a>
+        <a class="contact-card" href="mailto:ornek@mail.com">
+          <span class="ico">@</span><div><small>E-posta</small><strong>ornek@mail.com</strong></div>
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">© <span id="year"></span> Ad Soyad · Data Analyst Portfolio</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: data-analyst-portfolio
+    runtime: static
+    staticPublishPath: .
+    buildCommand: ""
